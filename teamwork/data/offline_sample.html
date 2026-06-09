@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PersonaTester Offline Sample</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.5; }
+    .card { max-width: 720px; border: 1px solid #ddd; padding: 24px; border-radius: 12px; }
+    .row { margin: 12px 0; }
+    button, input { padding: 10px 12px; margin: 4px 0; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Offline Sample Page</h1>
+    <p>This page is used when network access is unavailable.</p>
+    <div class="row">
+      <button id="login-btn">Login</button>
+      <button id="search-btn">Search</button>
+      <a href="#details" id="details-link">View Details</a>
+    </div>
+    <div class="row">
+      <label for="query">Query</label><br />
+      <input id="query" name="query" type="text" placeholder="Type something here" />
+    </div>
+    <div class="row">
+      <label for="notes">Notes</label><br />
+      <textarea id="notes" name="notes" placeholder="Add notes"></textarea>
+    </div>
+    <div class="row actions">
+      <button id="submit-btn">Submit</button>
+      <button id="save-btn">Save</button>
+    </div>
+  </div>
+</body>
+</html>
